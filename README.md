@@ -228,7 +228,7 @@ _Libraries for building programs that leverage AI._
 - [LocalAI](https://github.com/mudler/LocalAI) - Open Source OpenAI alternative, self-host AI models.
 - [Ollama](https://github.com/jmorganca/ollama) - Run large language models locally.
 - [OllamaFarm](https://github.com/presbrey/ollamafarm) - Manage, load-balance, and failover packs of Ollamas.
-
+- [GoVector](https://github.com/DotNetAge/govector) - An embeddable, pure Go vector database (SQLite for vectors) with HNSW indexing and Qdrant-compatible API.
 **[⬆ back to top](#contents)**
 
 ## Audio and Music
